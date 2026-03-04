@@ -1,0 +1,31 @@
+{
+  "account_id": "demo1",
+  "company_name": "Fire Company",
+  "business_hours": {
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "start": "8:00 AM",
+    "end": "5:00 PM",
+    "timezone": "EST"
+  },
+  "office_address": "",
+  "services_supported": [],
+  "emergency_definition": [
+    "Emergency mentioned but not fully defined"
+  ],
+  "emergency_routing_rules": {},
+  "non_emergency_routing_rules": {},
+  "call_transfer_rules": {},
+  "integration_constraints": [
+    "Never create sprinkler jobs in ServiceTrade"
+  ],
+  "after_hours_flow_summary": "",
+  "office_hours_flow_summary": "",
+  "questions_or_unknowns": [],
+  "notes": "Updated from onboarding (v2)"
+}

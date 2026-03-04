@@ -1,0 +1,11 @@
+# Changes from v1 → v2
+
+Business hours updated to Monday–Friday 8AM–5PM EST.
+
+Emergency routing clarified:
+- Sprinkler leak calls are transferred immediately.
+
+Added integration constraint:
+- Never create sprinkler jobs in ServiceTrade.
+
+Onboarding data replaced assumptions from demo call.

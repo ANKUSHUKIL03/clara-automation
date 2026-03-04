@@ -1,0 +1,25 @@
+{
+  "account_id": "demo3",
+  "company_name": "",
+  "business_hours": {
+    "days": [],
+    "start": "",
+    "end": "",
+    "timezone": ""
+  },
+  "office_address": "",
+  "services_supported": [],
+  "emergency_definition": [
+    "Emergency mentioned but not fully defined"
+  ],
+  "emergency_routing_rules": {},
+  "non_emergency_routing_rules": {},
+  "call_transfer_rules": {},
+  "integration_constraints": [],
+  "after_hours_flow_summary": "",
+  "office_hours_flow_summary": "",
+  "questions_or_unknowns": [
+    "Company name not clearly mentioned"
+  ],
+  "notes": "Generated from demo transcript (v1)"
+}
